@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Isaqueu Afonso — Desenvolvimento Web</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Barlow+Condensed:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+      <a href="#hero" class="nav-logo">IA<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#portfolio">Portfólio</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#contato" class="nav-cta">Contratar</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-tag">Desenvolvimento Web</p>
+          <h1>
+            Seu concorrente<br />
+            <span class="line-red">já tem site.</span>
+            <span class="line-dim">Você ainda vai esperar?</span>
+          </h1>
+          <p class="hero-sub">
+            Crio sites e landing pages que transformam visitantes em clientes
+            pagantes. Sem enrolação, sem template genérico — só resultado.
+          </p>
+          <div class="hero-actions">
+            <a href="#contato" class="btn-primary">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+                />
+              </svg>
+              Falar no WhatsApp
+            </a>
+            <a href="#portfolio" class="btn-secondary">Ver Portfólio</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num">5+</span>
+              <span class="stat-label">Projetos Entregues</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">100%</span>
+              <span class="stat-label">Responsivo</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">48h</span>
+              <span class="stat-label">Prazo Médio</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-photo-wrap">
+          <div class="hero-photo">
+            <div class="photo-placeholder">
+              <img src="photo-profissional.png" alt="Isaqueu Afonso" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos">
+      <div class="services-header reveal">
+        <div>
+          <p class="section-tag">O que eu faço</p>
+          <h2 class="section-title">
+            SERVIÇOS QUE<br /><span style="color: var(--red)"
+              >GERAM RESULTADO</span
+            >
+          </h2>
+        </div>
+        <p class="section-sub">
+          Cada projeto é desenvolvido com foco em um objetivo único: transformar
+          visitantes em clientes para o seu negócio.
+        </p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal reveal-delay-1">
+          <span class="service-num">01</span>
+          <div class="service-icon">🎯</div>
+          <h3 class="service-title">Landing Pages</h3>
+          <p class="service-desc">
+            Páginas de venda criadas para converter. Estrutura pensada em cada
+            detalhe para transformar visitantes em clientes.
+          </p>
+          <ul class="service-features">
+            <li>Design focado em conversão</li>
+            <li>Copywriting persuasivo</li>
+            <li>Botão WhatsApp integrado</li>
+            <li>Otimizado para celular</li>
+          </ul>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <span class="service-num">02</span>
+          <div class="service-icon">🏢</div>
+          <h3 class="service-title">Sites Institucionais</h3>
+          <p class="service-desc">
+            Presença digital profissional para seu negócio. Transmita
+            credibilidade e conquiste novos clientes online.
+          </p>
+          <ul class="service-features">
+            <li>Design exclusivo e moderno</li>
+            <li>Identidade visual preservada</li>
+            <li>Múltiplas seções</li>
+            <li>Formulário de contato</li>
+          </ul>
+        </div>
+        <div class="service-card reveal reveal-delay-3">
+          <span class="service-num">03</span>
+          <div class="service-icon">🔄</div>
+          <h3 class="service-title">Redesign</h3>
+          <p class="service-desc">
+            Seu site está desatualizado e afastando clientes? Eu faço a
+            transformação completa — moderno, rápido e que vende.
+          </p>
+          <ul class="service-features">
+            <li>Análise do site atual</li>
+            <li>Modernização visual</li>
+            <li>Melhoria de desempenho</li>
+            <li>Responsividade total</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- PORTFÓLIO -->
+    <section id="portfolio">
+      <div class="reveal">
+        <p class="section-tag">Trabalhos recentes</p>
+        <h2 class="section-title">PORTFÓLIO</h2>
+        <p class="section-sub">
+          Projetos desenvolvidos para diferentes segmentos de negócio.
+        </p>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card reveal reveal-delay-1">
+          <div class="portfolio-corner tl"></div>
+          <div class="portfolio-corner br"></div>
+          <div class="portfolio-card-inner">
+            <span class="portfolio-card-tag">Advocacia</span>
+            <p class="portfolio-card-title">EM BREVE</p>
+            <p class="portfolio-card-soon">projeto em desenvolvimento</p>
+          </div>
+        </div>
+        <div class="portfolio-card reveal reveal-delay-2">
+          <div class="portfolio-corner tl"></div>
+          <div class="portfolio-corner br"></div>
+          <div class="portfolio-card-inner">
+            <span class="portfolio-card-tag">Saúde</span>
+            <p class="portfolio-card-title">EM BREVE</p>
+            <p class="portfolio-card-soon">projeto em desenvolvimento</p>
+          </div>
+        </div>
+        <div class="portfolio-card reveal reveal-delay-3">
+          <div class="portfolio-corner tl"></div>
+          <div class="portfolio-corner br"></div>
+          <div class="portfolio-card-inner">
+            <span class="portfolio-card-tag">Coach & Mentor</span>
+            <p class="portfolio-card-title">EM BREVE</p>
+            <p class="portfolio-card-soon">projeto em desenvolvimento</p>
+          </div>
+        </div>
+        <div class="portfolio-card reveal reveal-delay-4">
+          <div class="portfolio-corner tl"></div>
+          <div class="portfolio-corner br"></div>
+          <div class="portfolio-card-inner">
+            <span class="portfolio-card-tag">Personal Trainer</span>
+            <p class="portfolio-card-title">EM BREVE</p>
+            <p class="portfolio-card-soon">projeto em desenvolvimento</p>
+          </div>
+        </div>
+        <div class="portfolio-card reveal reveal-delay-5">
+          <div class="portfolio-corner tl"></div>
+          <div class="portfolio-corner br"></div>
+          <div class="portfolio-card-inner">
+            <span class="portfolio-card-tag">Nutrição</span>
+            <p class="portfolio-card-title">EM BREVE</p>
+            <p class="portfolio-card-soon">projeto em desenvolvimento</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos">
+      <div class="reveal">
+        <p class="section-tag">Prova social</p>
+        <h2 class="section-title">
+          O QUE DIZEM<br /><span style="color: var(--purple)"
+            >SOBRE O TRABALHO</span
+          >
+        </h2>
+        <p class="section-sub">
+          Depoimentos de clientes que transformaram sua presença digital.
+        </p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal reveal-delay-1">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span
+            ><span class="star">★</span><span class="star">★</span
+            ><span class="star">★</span>
+          </div>
+          <p class="testimonial-text placeholder">
+            Depoimento em breve. Se você é um cliente satisfeito, entre em
+            contato para compartilhar sua experiência.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👤</div>
+            <div>
+              <p class="author-name">Cliente em breve</p>
+              <p class="author-role">Aguardando depoimento</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span
+            ><span class="star">★</span><span class="star">★</span
+            ><span class="star">★</span>
+          </div>
+          <p class="testimonial-text placeholder">
+            Depoimento em breve. Se você é um cliente satisfeito, entre em
+            contato para compartilhar sua experiência.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👤</div>
+            <div>
+              <p class="author-name">Cliente em breve</p>
+              <p class="author-role">Aguardando depoimento</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-3">
+          <div class="testimonial-stars">
+            <span class="star">★</span><span class="star">★</span
+            ><span class="star">★</span><span class="star">★</span
+            ><span class="star">★</span>
+          </div>
+          <p class="testimonial-text placeholder">
+            Depoimento em breve. Se você é um cliente satisfeito, entre em
+            contato para compartilhar sua experiência.
+          </p>
+          <div class="testimonial-author">
+            <div class="author-avatar">👤</div>
+            <div>
+              <p class="author-name">Cliente em breve</p>
+              <p class="author-role">Aguardando depoimento</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- CTA FINAL -->
+    <section id="contato">
+      <div class="cta-content reveal">
+        <p class="cta-eyebrow">Pronto para começar?</p>
+        <h2 class="cta-title">CHEGA DE<br /><span>PERDER CLIENTES</span></h2>
+        <p class="cta-sub">
+          Cada dia sem um site profissional é mais dinheiro indo para o seu
+          concorrente. Me chama agora e vamos resolver isso juntos.
+        </p>
+        <!-- Substitua o número pelo seu WhatsApp real -->
+        <a
+          href="https://wa.me/5591986055712?text=Olá%20Isaqueu!%20Gostaria%20de%20um%20orçamento%20para%20meu%20site."
+          class="btn-whatsapp"
+          target="_blank"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+            />
+          </svg>
+          QUERO MEU SITE AGORA
+        </a>
+        <p class="cta-note">Resposta em até 1 hora • Orçamento gratuito</p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p class="footer-copy">
+        © 2025 Isaqueu Afonso — Todos os direitos reservados
+      </p>
+      <a href="#hero" class="footer-logo">IA<span>.</span></a>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>
